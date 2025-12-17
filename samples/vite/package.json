@@ -1,0 +1,14 @@
+{
+  "name": "js-teach-vite-sample",
+  "version": "1.0.0",
+  "description": "Vite打包示例用于教学",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
+

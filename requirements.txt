@@ -1,0 +1,33 @@
+# 核心依赖
+langgraph>=0.2.15
+langchain-core>=0.3.0
+jinja2>=3.1.4
+playwright==1.48.0
+typer[all]>=0.12.3
+pyyaml>=6.0.2
+haralyzer>=1.9.2
+typing-extensions>=4.10.0
+httpx>=0.27.0
+tenacity>=8.2.0
+pydantic[dotenv]>=2.0.0
+python-dotenv>=1.0.0
+
+# 可选依赖（推荐安装AST解析器以提升分析准确性）
+esprima>=1.4.1  # AST 解析器（推荐，更准确）
+# pyjsparser>=2.7.1  # AST 解析器（备选）
+# zhipuai>=2.0.0  # GLM 模型支持
+# mitmproxy>=10.0.0  # 代理工具
+
+# LLM 客户端依赖（必需，用于 AI 代码生成）
+openai>=1.0.0  # OpenAI 客户端（用于 OpenAI 兼容 API）
+anthropic>=0.18.0  # Anthropic 客户端（可选，用于原生 Claude API）
+
+# Web界面依赖
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# 开发依赖
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
+# pytest-mock>=3.11.0
+

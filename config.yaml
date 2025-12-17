@@ -1,0 +1,12 @@
+# JavaScript混淆技术学习工具 - 配置文件
+# 
+# 本工具专注于教学用途，配置项已大幅简化
+# 如需自定义，可修改以下配置
+
+# 日志级别: DEBUG, INFO, WARNING, ERROR
+logging:
+  level: INFO
+
+# 报告输出目录
+output:
+  reports_dir: "outputs/reports"

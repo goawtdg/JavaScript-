@@ -1,0 +1,45 @@
+[tool.poetry]
+name = "js-reverse-framework"
+version = "0.1.0"
+description = "LangGraph-based semi-automatic JS parameter encryption reverse engineering framework"
+authors = ["Astronaut <you@example.com>"]
+readme = "README.md"
+# 这里只使用 Poetry 做依赖管理，不打包当前项目为可安装包
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.11.9,<3.12"
+langgraph = ">=0.2.15"
+langchain-core = ">=0.3.0"
+jinja2 = ">=3.1.4"
+playwright = "==1.48.0"
+playwright-stealth = "^1.0.6"
+typer = {extras = ["all"], version = ">=0.12.3"}
+pyyaml = ">=6.0.2"
+haralyzer = ">=1.9.2"
+mitmproxy = {version = ">=10.0.0", optional = true}
+typing-extensions = ">=4.10.0"
+httpx = ">=0.27.0"
+tenacity = ">=8.2.0"
+pydantic = {version = ">=2.0.0", extras = ["dotenv"]}
+esprima = {version = ">=1.4.1", optional = true}
+pyjsparser = {version = ">=2.7.1", optional = true}
+zhipuai = {version = ">=2.0.0", optional = true}
+
+[tool.poetry.extras]
+mitm = ["mitmproxy"]
+ast = ["esprima", "pyjsparser"]
+glm = ["zhipuai"]
+
+[tool.poetry.group.dev.dependencies]
+ruff = ">=0.6.0"
+pre-commit = ">=3.8.0"
+pytest = ">=7.4.0"
+pytest-asyncio = ">=0.21.0"
+pytest-mock = ">=3.11.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+

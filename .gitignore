@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 项目特定
+*.har
+*_sign_patch.py
+checkpoints.db
+*.db
+
+# 测试输出
+test_*.py
+*_test.py
+find_*.py
+debug_*.py
+
+# 日志
+*.log
+
+# 输出目录（报告文件）
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 环境变量和密钥
+.env
+.env.local
+*.key
+
+# 账号文件（敏感信息）
+accounts.txt
+
